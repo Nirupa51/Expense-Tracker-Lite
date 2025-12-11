@@ -1,0 +1,24 @@
+{
+  "name": "expense-tracker-lite",
+  "version": "1.0.0",
+  "description": "A fullstack expense tracking application with authentication",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "expense",
+    "tracker",
+    "fullstack",
+    "authentication"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "express-session": "^1.18.0",
+    "bcrypt": "^5.1.1"
+  }
+}

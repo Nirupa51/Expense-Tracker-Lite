@@ -1,0 +1,104 @@
+[
+  {
+    "id": "1761580869473muqusy3my",
+    "name": "Food",
+    "amount": 200,
+    "category": "Food",
+    "date": "2025-10-27"
+  },
+  {
+    "id": "1761580919686ugue011k4",
+    "name": "Travel",
+    "amount": 20,
+    "category": "Travel",
+    "date": "2025-10-27"
+  },
+  {
+    "id": "1761613635302zkh1g0onv",
+    "userId": "1761613568192vvw41ugeh",
+    "name": "Dosa",
+    "amount": 40,
+    "category": "Food",
+    "date": "2025-10-28"
+  },
+  {
+    "id": "17616136912858am8xdgyy",
+    "userId": "1761613568192vvw41ugeh",
+    "name": "A Dress",
+    "amount": 500,
+    "category": "Shopping",
+    "date": "2025-10-27"
+  },
+  {
+    "id": "1761613868685poogw8q0h",
+    "userId": "1761613822630vdh90ep7v",
+    "name": "Lunch",
+    "amount": 40,
+    "category": "Food",
+    "date": "2025-10-28"
+  },
+  {
+    "id": "1761613890824gi9na4276",
+    "userId": "1761613822630vdh90ep7v",
+    "name": "Travel",
+    "amount": 40,
+    "category": "Travel",
+    "date": "2025-10-28"
+  },
+  {
+    "id": "1761626621485x4t8ztg9v",
+    "userId": "1761613822630vdh90ep7v",
+    "name": "electricity",
+    "amount": 600,
+    "category": "Bills",
+    "date": "2025-10-28"
+  },
+  {
+    "id": "17616283730665jgphchjw",
+    "userId": "1761628304772bt9k3gfbj",
+    "name": "shopping",
+    "amount": 500,
+    "category": "Shopping",
+    "date": "2025-10-28"
+  },
+  {
+    "id": "1761628438591zlr7hn0gq",
+    "userId": "1761628304772bt9k3gfbj",
+    "name": "electricity",
+    "amount": 300,
+    "category": "Bills",
+    "date": "2025-10-28"
+  },
+  {
+    "id": "176162846996176wru7cjj",
+    "userId": "1761628304772bt9k3gfbj",
+    "name": "groceries",
+    "amount": 2000,
+    "category": "Other",
+    "date": "2025-10-28"
+  },
+  {
+    "id": "17617347596296mfyudi15",
+    "userId": "1761734576517nmihvigim",
+    "name": "Lunch",
+    "amount": 30,
+    "category": "Food",
+    "date": "2025-10-29"
+  },
+  {
+    "id": "17617347906399mh2lqmxu",
+    "userId": "1761734576517nmihvigim",
+    "name": "Travel",
+    "amount": 20,
+    "category": "Travel",
+    "date": "2025-10-29"
+  },
+  {
+    "id": "176173481653572tj5bl1q",
+    "userId": "1761734576517nmihvigim",
+    "name": "Books",
+    "amount": 60,
+    "category": "Other",
+    "date": "2025-10-29"
+  }
+]

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💰 Expense Tracker Lite</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💰 Expense Tracker Lite</h1>
+            <p class="tagline">Track your daily spending easily, <span id="usernameDisplay"></span></p>
+            <button class="btn btn-secondary" id="logoutBtn">Logout</button>
+        </header>
+        <div class="card">
+            <h2>Add New Expense</h2>
+            <form id="expenseForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="expenseName">Name</label>
+                        <input type="text" id="expenseName" placeholder="e.g., Grocery Shopping" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="expenseAmount">Amount (₹)</label>
+                        <input type="number" id="expenseAmount" placeholder="0.00" step="0.01" min="0" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="expenseCategory">Category</label>
+                        <select id="expenseCategory">
+                            <option value="Food">Food</option>
+                            <option value="Travel">Travel</option>
+                            <option value="Shopping">Shopping</option>
+                            <option value="Bills">Bills</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="expenseDate">Date</label>
+                        <input type="date" id="expenseDate" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="spendingLimit">Daily Spending Limit (₹)</label>
+                    <input type="number" id="spendingLimit" placeholder="e.g., 1000" step="0.01" min="0">
+                </div>
+                <button type="submit" class="btn btn-primary" id="submitBtn">Add Expense</button>
+                <button type="button" class="btn btn-secondary" id="cancelEditBtn" style="display: none;">Cancel Edit</button>
+            </form>
+        </div>
+        <div class="card">
+            <h2>Filter Expenses</h2>
+            <div class="filter-row">
+                <div class="form-group">
+                    <label for="filterCategory">Category</label>
+                    <select id="filterCategory">
+                        <option value="all">All Categories</option>
+                        <option value="Food">Food</option>
+                        <option value="Travel">Travel</option>
+                        <option value="Shopping">Shopping</option>
+                        <option value="Bills">Bills</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="filterDate">Date</label>
+                    <input type="date" id="filterDate">
+                </div>
+                <div class="form-group">
+                    <label for="filterMonth">Month</label>
+                    <input type="month" id="filterMonth">
+                </div>
+                <div class="filter-buttons">
+                    <button class="btn btn-primary" id="applyFilterBtn">Apply Filter</button>
+                    <button class="btn btn-secondary" id="clearFilterBtn">Clear Filter</button>
+                </div>
+            </div>
+        </div>
+        <div class="total-display">
+            <h2>Total Spent: <span id="totalAmount">₹0.00</span></h2>
+            <p id="limitAlert" style="color: red; display: none;"></p>
+        </div>
+        <div class="card">
+            <div class="table-header">
+                <h2>All Expenses</h2>
+                <button class="btn btn-danger" id="clearAllBtn">Clear All</button>
+            </div>
+            <div class="table-container">
+                <table id="expenseTable">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Amount</th>
+                            <th>Category</th>
+                            <th>Date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="expenseTableBody">
+                        <tr class="no-data">
+                            <td colspan="5">No expenses yet. Add your first expense above!</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <div class="card">
+            <h2>Spending by Category</h2>
+            <div class="chart-container">
+                <canvas id="expenseChart"></canvas>
+            </div>
+            <p class="chart-note" id="chartNote">Add expenses to see the breakdown</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
